@@ -1,5 +1,4 @@
-
-### 8. `Technologies-et-outils`
+### 8. Technologies-et-outils
 
 ```markdown
 # Technologies et outils
