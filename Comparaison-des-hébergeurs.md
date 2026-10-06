@@ -48,17 +48,17 @@ Les critères utilisés pour la comparaison sont :
 
 ## Comparatif des hébergeurs
 
-| Fournisseur | Offre | CPU | RAM | Stockage | Débit réseau | Trafic | Prix indicatif HT/mois |
-|---|---|---:|---:|---:|---:|---|---:|
-| OVHcloud | VPS-1 | 2 vCore | 4 Go | 40 Go NVMe | 500 Mbit/s | Illimité | 3,81 € |
-| OVHcloud | VPS-2 | 4 vCore | 8 Go | 75 Go NVMe | 1 Gbit/s | Illimité | 7,21 € |
-| LWS | VPS S | 2 vCore | 4 Go ECC | 100 Go | 100 Mbit/s | Illimité | 9,99 € |
-| LWS | VPS M | 4 vCore | 8 Go ECC | 150 Go NVMe | 250 Mbit/s | Illimité | 19,99 € |
-| LWS | VPS L | 6 vCore | 12 Go ECC | 200 Go NVMe | 250 Mbit/s | Illimité | 29,99 € |
-| Scaleway | START-2-S | 2 vCPU | 2 Go | 30 Go NVMe | 250 Mbit/s | Selon offre | 6,99 € |
-| Scaleway | START-2-M | 3 vCPU | 4 Go | 40 Go NVMe | 300 Mbit/s | Selon offre | 14,49 € |
-| IONOS | VPS M+ | 4 vCore | 4 Go | 120 Go NVMe | Jusqu'à 1 Gbit/s | Illimité | 9 €* |
-| IONOS | VPS L+ | 6 vCore | 8 Go | 240 Go NVMe | Jusqu'à 1 Gbit/s | Illimité | 18 €* |
+|Chois| Fournisseur | Offre | CPU | RAM | Stockage | Débit réseau | Trafic | Prix indicatif HT/mois |
+||---|---|---:|---:|---:|---:|---|---:|
+|| OVHcloud | VPS-1 | 2 vCore | 4 Go | 40 Go NVMe | 500 Mbit/s | Illimité | 3,81 € |
+|U+2715| OVHcloud | VPS-2 | 4 vCore | 8 Go | 75 Go NVMe | 1 Gbit/s | Illimité | 7,21 € |
+|| LWS | VPS S | 2 vCore | 4 Go ECC | 100 Go | 100 Mbit/s | Illimité | 9,99 € |
+|| LWS | VPS M | 4 vCore | 8 Go ECC | 150 Go NVMe | 250 Mbit/s | Illimité | 19,99 € |
+|| LWS | VPS L | 6 vCore | 12 Go ECC | 200 Go NVMe | 250 Mbit/s | Illimité | 29,99 € |
+|| Scaleway | START-2-S | 2 vCPU | 2 Go | 30 Go NVMe | 250 Mbit/s | Selon offre | 6,99 € |
+|| Scaleway | START-2-M | 3 vCPU | 4 Go | 40 Go NVMe | 300 Mbit/s | Selon offre | 14,49 € |
+|| IONOS | VPS M+ | 4 vCore | 4 Go | 120 Go NVMe | Jusqu'à 1 Gbit/s | Illimité | 9 €* |
+|| IONOS | VPS L+ | 6 vCore | 8 Go | 240 Go NVMe | Jusqu'à 1 Gbit/s | Illimité | 18 €* |
 
 \* Les prix promotionnels peuvent évoluer et le tarif normal doit être vérifié avant la souscription.
 
