@@ -59,7 +59,7 @@ Les critères utilisés pour la comparaison sont :
 |  | Scaleway | DEV1-L | 4 vCPU | 8 Go | SSD / stockage bloc | 400 Mbit/s | Selon consommation | ~31,27 € | ✅ Bonne |
 |  | IONOS | VPS M+ | 2 vCores | 4 Go | 120 Go NVMe | Jusqu'à 1 Gbit/s | Illimité | 12 € | ⚠️ Limitée |
 |  | IONOS | VPS L+ | 4 vCores | 8 Go | 240 Go NVMe | Jusqu'à 1 Gbit/s | Illimité | 22 € | ✅ Très bonne |
-|  | OnetSolutions | GP-8 | 4 vCPU Intel Xeon | 8 Go DDR4 | 80 Go NVMe | 250 Mbit/s | Illimité | 12,79 € | ✅ Très bonne |
+|:white_check_mark:| OnetSolutions | GP-8 | 4 vCPU Intel Xeon | 8 Go DDR4 | 80 Go NVMe | 250 Mbit/s | Illimité | 12,79 € | ✅ Très bonne |
 
 **Tarifs et caractéristiques vérifiés le 06/10/2026. Les prix peuvent évoluer après cette date.**
 
