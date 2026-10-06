@@ -73,15 +73,15 @@ Les critères utilisés pour la comparaison sont :
 
 ## Comparaison générale
 
-| Critère | OVHcloud | LWS | Scaleway | IONOS |
-|---|---|---|---|---|
-| Serveur en France | Oui | Oui | Oui | Selon l'offre |
-| Offre 4 Go RAM | 3,81 € HT | 9,99 € HT | ~14,74 € HT | 12 € HT |
-| Offre 8 Go RAM | 7,21 € HT | 19,99 € HT | ~31,27 € HT | 22 € HT |
-| Stockage | 40 à 75 Go SSD NVMe | 100 à 150 Go SSD/NVMe | Selon l'offre | 120 à 240 Go NVMe |
-| Débit réseau | 500 Mbit/s à 1 Gbit/s | 100 à 300 Mbit/s | 200 à 400 Mbit/s | Jusqu'à 1 Gbit/s |
-| Trafic | Illimité | Illimité | Trafic sortant inclus selon l'offre | Illimité |
-| Accès administrateur | Root | Root / Infogéré selon l'offre | Root | Root |
+| Critère | OVHcloud | LWS | Scaleway | IONOS | OnetSolutions |
+|---|---|---|---|---|---|
+| Serveur en France | Oui | Oui | Oui | Selon l'offre | Oui |
+| Offre 4 Go RAM | 3,81 € HT | 9,99 € HT | ~14,74 € HT | 12 € HT | — |
+| Offre 8 Go RAM | 7,21 € HT | 19,99 € HT | ~31,27 € HT | 22 € HT | 12,79 € HT |
+| Stockage | 40 à 75 Go SSD NVMe | 100 à 150 Go SSD/NVMe | Selon l'offre | 120 à 240 Go NVMe | 80 Go NVMe |
+| Débit réseau | 500 Mbit/s à 1 Gbit/s | 100 à 300 Mbit/s | 200 à 400 Mbit/s | Jusqu'à 1 Gbit/s | 250 Mbit/s à 1 Gbit/s |
+| Trafic | Illimité | Illimité | Trafic sortant inclus selon l'offre | Illimité | Illimité |
+| Accès administrateur | Root | Root / Infogéré selon l'offre | Root | Root | Root |
 
 \* Tarif promotionnel susceptible d'évoluer.
 
