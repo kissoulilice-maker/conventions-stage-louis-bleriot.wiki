@@ -51,7 +51,7 @@ Les critères utilisés pour la comparaison sont :
 | Choix | Fournisseur | Offre | CPU | RAM | Stockage | Débit réseau | Trafic | Prix indicatif HT/mois | Place pour DocuBlériot |
 |---|---|---|---:|---:|---:|---:|---|---:|---|
 |  | OVHcloud | VPS-1 | 2 vCores | 4 Go | 40 Go SSD NVMe | 500 Mbit/s | Illimité | 3,81 € | ⚠️ Limitée |
-|  | OVHcloud | VPS-2 | 4 vCores | 8 Go | 75 Go SSD NVMe | 1 Gbit/s | Illimité | 7,21 € | ✅ Bonne |
+|  | OVHcloud | VPS-2 non disponible | 4 vCores | 8 Go | 75 Go SSD NVMe | 1 Gbit/s | Illimité | 7,21 € | ✅ Bonne |
 |  | LWS | VPS S | 2 vCores | 4 Go ECC | 100 Go SSD NVMe | 250 Mbit/s | Illimité | 9,99 € | ⚠️ Limitée |
 |  | LWS | VPS M | 4 vCores | 8 Go ECC | 150 Go SSD NVMe | 200 Mbit/s | Illimité | 19,99 € | ✅ Bonne |
 |  | LWS | VPS L | 6 vCores | 12 Go ECC | 200 Go | 300 Mbit/s | Illimité | 29,99 € | ✅ Très bonne |
@@ -66,8 +66,8 @@ Les critères utilisés pour la comparaison sont :
 **Légende :**
 - ✅ Bonne / Très bonne : ressources suffisantes pour l'architecture prévue de DocuBlériot.
 - ⚠️ Limitée : suffisante pour commencer, mais moins de marge pour plusieurs utilisateurs ou services.
-[text](url)
-\* Les prix promotionnels peuvent évoluer et le tarif normal doit être vérifié avant la souscription.
+
+Les prix promotionnels peuvent évoluer et le tarif normal doit être vérifié avant la souscription.
 
 ---
 
