@@ -50,17 +50,17 @@ Les critères utilisés pour la comparaison sont :
 
 | Choix | Fournisseur | Offre | CPU | RAM | Stockage | Débit réseau | Trafic | Prix indicatif HT/mois |
 |---|---|---|---:|---:|---:|---:|---|---:|
-|  | OVHcloud | VPS-1 | 2 vCore | 4 Go | 40 Go NVMe | 500 Mbit/s | Illimité | 3,81 € |
-| :white_check_mark: | OVHcloud | VPS-2 | 4 vCore | 8 Go | 75 Go NVMe | 1 Gbit/s | Illimité | 7,21 € |
-| | LWS | VPS S | 2 vCore | 4 Go ECC | 100 Go | 100 Mbit/s | Illimité | 9,99 € |
-| | LWS | VPS M | 4 vCore | 8 Go ECC | 150 Go NVMe | 250 Mbit/s | Illimité | 19,99 € |
-| | LWS | VPS L | 6 vCore | 12 Go ECC | 200 Go NVMe | 250 Mbit/s | Illimité | 29,99 € |
-| | Scaleway | START-2-S | 2 vCPU | 2 Go | 30 Go NVMe | 250 Mbit/s | Selon offre | 6,99 € |
-| | Scaleway | START-2-M | 3 vCPU | 4 Go | 40 Go NVMe | 300 Mbit/s | Selon offre | 14,49 € |
-| | IONOS | VPS M+ | 4 vCore | 4 Go | 120 Go NVMe | Jusqu'à 1 Gbit/s | Illimité | 9 €* |
-| | IONOS | VPS L+ | 6 vCore | 8 Go | 240 Go NVMe | Jusqu'à 1 Gbit/s | Illimité | 18 €* |
+|  | OVHcloud | VPS-1 | 2 vCores | 4 Go | 40 Go SSD NVMe | 500 Mbit/s | Illimité | 3,81 € |
+| :white_check_mark: | OVHcloud | VPS-2 | 4 vCores | 8 Go | 75 Go SSD NVMe | 1 Gbit/s | Illimité | 7,21 € |
+|  | LWS | VPS S | 2 vCore | 4 Go ECC | 100 Go SSD NVMe | 250 Mbit/s | Illimité | 9,99 € |
+|  | LWS | VPS M | 4 vCores | 8 Go ECC | 150 Go SSD NVMe | 200 Mbit/s | Illimité | 19,99 € |
+|  | LWS | VPS L | 6 vCores | 12 Go ECC | 200 Go | 300 Mbit/s | Illimité | 29,99 € |
+|  | Scaleway | VPS-START-2-S | 2 vCPU | 2 Go | 30 Go SSD NVMe | 250 Mbit/s | — | 6,99 € |
+|  | Scaleway | VPS-START-2-M | 3 vCPU | 4 Go | 40 Go SSD NVMe | 300 Mbit/s | — | 14,49 € |
+|  | IONOS | VPS M+ | 2 vCores | 4 Go | 120 Go NVMe | Jusqu'à 1 Gbit/s | Illimité | 12 € |
+|  | IONOS | VPS L+ | 4 vCores | 8 Go | 240 Go NVMe | Jusqu'à 1 Gbit/s | Illimité | 22 € |
 
-\* Les prix promotionnels peuvent évoluer.
+**Tarifs vérifiés le 06/10/2026 sur les sites officiels des fournisseurs. Les prix peuvent évoluer après cette date.**
 
 \* Les prix promotionnels peuvent évoluer et le tarif normal doit être vérifié avant la souscription.
 
@@ -71,12 +71,12 @@ Les critères utilisés pour la comparaison sont :
 | Critère | OVHcloud | LWS | Scaleway | IONOS |
 |---|---|---|---|---|
 | Serveur en France | Oui | Oui | Oui | Selon l'offre |
-| Offre 4 Go RAM | 3,81 € HT | 9,99 € HT | 14,49 € HT | 9 € HT* |
-| Offre 8 Go RAM | 7,21 € HT | 19,99 € HT | 23,49 € HT | 18 € HT* |
-| Stockage | 40 à 75 Go NVMe | 100 à 150 Go | 30 à 100 Go NVMe | 120 à 240 Go NVMe |
-| Débit réseau | 500 Mbit/s à 1 Gbit/s | 100 à 250 Mbit/s | 250 à 500 Mbit/s | Jusqu'à 1 Gbit/s |
-| Trafic | Illimité | Illimité | Selon offre | Illimité |
-| Accès administrateur | Root | Root / Infogéré | Root | Root |
+| Offre 4 Go RAM | 3,81 € HT | 9,99 € HT | ~14,74 € HT | 12 € HT |
+| Offre 8 Go RAM | 7,21 € HT | 19,99 € HT | ~31,27 € HT | 22 € HT |
+| Stockage | 40 à 75 Go SSD NVMe | 100 à 150 Go SSD/NVMe | Selon l'offre | 120 à 240 Go NVMe |
+| Débit réseau | 500 Mbit/s à 1 Gbit/s | 100 à 300 Mbit/s | 200 à 400 Mbit/s | Jusqu'à 1 Gbit/s |
+| Trafic | Illimité | Illimité | Trafic sortant inclus selon l'offre | Illimité |
+| Accès administrateur | Root | Root / Infogéré selon l'offre | Root | Root |
 
 \* Tarif promotionnel susceptible d'évoluer.
 
@@ -93,7 +93,10 @@ Les critères utilisés pour la comparaison sont :
 | HTTPS | Oui | Oui | Oui | Oui |
 | Accès depuis Internet | Oui | Oui | Oui | Oui |
 | Hébergement en France | Oui | Oui | Oui | Selon l'offre |
-| Adapté à DocuBlériot | Très bien | Très bien | Bien | Très bien |
+| Accès administrateur | Oui | Oui | Oui | Oui |
+| Adapté à DocuBlériot | Très bien | Très bien | Très bien | Très bien |
+
+**Vérification effectuée le 06/10/2026.**
 
 ---
 
