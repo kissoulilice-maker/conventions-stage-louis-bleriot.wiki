@@ -67,8 +67,6 @@ Les critères utilisés pour la comparaison sont :
 - ✅ Bonne / Très bonne : ressources suffisantes pour l'architecture prévue de DocuBlériot.
 - ⚠️ Limitée : suffisante pour commencer, mais moins de marge pour plusieurs utilisateurs ou services.
 
-Les prix promotionnels peuvent évoluer et le tarif normal doit être vérifié avant la souscription.
-
 ---
 
 ## Comparaison générale
