@@ -86,14 +86,14 @@ Les principaux critères étudiés sont :
 
 ## Présentation des offres
 
-### OnetSolutions — GP-8
+### OnetSolutions — HP-8
 
-L'offre **GP-8** dispose de :
+L'offre **HP-8** dispose de :
 
-- **4 vCPU Intel Xeon** ;
+- **4 vCPU AMD EPYC 9554** ;
 - **8 Go de RAM DDR4** ;
 - **80 Go NVMe ou 160 Go SSD** ;
-- **250 Mbit/s** ;
+- **1 Gbit/s** ;
 - trafic **illimité** ;
 - hébergement disponible en **France** ;
 - accès **Root**.
