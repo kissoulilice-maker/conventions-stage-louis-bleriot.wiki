@@ -2,47 +2,38 @@
 
 ## Objectif
 
-Pour le projet DocuBlériot, plusieurs solutions d'hébergement ont été étudiées afin de pouvoir rendre l'application accessible depuis Internet.
+Le projet **DocuBlériot** doit pouvoir fonctionner sur un serveur distant afin de ne plus dépendre de **XAMPP** sur les postes locaux.
 
-L'objectif est de ne plus dépendre uniquement du serveur XAMPP installé sur le PC du lycée.
+Le serveur doit permettre :
 
-Le serveur distant devra pouvoir accueillir :
-
-- l'application PHP
-- l'API utilisée par l'application Android
-- la base de données MySQL/MariaDB
-- DocuSeal
-- les documents générés
-- le service HTTPS
-
-L'application pourra ainsi être utilisée depuis :
-
-- le lycée
-- la maison
-- un téléphone portable
-- un autre réseau Internet
+- d’héberger l’application **PHP** ;
+- d’utiliser une base de données **MySQL/MariaDB** ;
+- de rendre accessible l’**API Android** ;
+- d’installer et d’utiliser **DocuSeal** ;
+- de stocker les documents générés ;
+- de mettre en place une connexion **HTTPS** ;
+- d’être accessible depuis le lycée, le domicile, un smartphone ou un autre réseau.
 
 ---
 
 ## Solutions étudiées
 
-Les principaux fournisseurs étudiés sont :
+Les hébergeurs retenus pour la comparaison sont :
 
-- OVHcloud
-- LWS
-- Scaleway
-- IONOS
+- [OnetSolutions](https://onetsolutions.net/) ;
+- [LWS](https://www.lws.fr/) ;
+- [Scaleway](https://www.scaleway.com/fr/).
 
-Les critères utilisés pour la comparaison sont :
+Les principaux critères étudiés sont :
 
-- nombre de vCore
-- mémoire RAM
-- espace de stockage
-- débit réseau
-- trafic disponible
-- accès administrateur
-- localisation du serveur
-- prix
+- nombre de vCPU / vCores ;
+- quantité de RAM ;
+- stockage ;
+- débit réseau ;
+- trafic inclus ;
+- accès administrateur ;
+- localisation du serveur ;
+- prix.
 
 ---
 
@@ -55,11 +46,9 @@ Les critères utilisés pour la comparaison sont :
 |  | [LWS](https://www.lws.fr/serveur-dedie-infogere.php) | **VPS L** | 6 vCores Intel Xeon | 12 Go ECC | 200 Go | 300 Mbit/s | Illimité | **29,99 €** | 🇫🇷 ✅ |
 |  | [Scaleway](https://www.scaleway.com/fr/tarifs/virtual-instances/) | **DEV1-L** | 4 vCPU | 8 Go | SSD / stockage bloc | 400 Mbit/s | Trafic sortant inclus | **~31,27 €** | 🇫🇷 ✅ |
 
-**Tarifs et caractéristiques vérifiés le 06/10/2026. Les prix peuvent évoluer après cette date.**
+> **Note :** tarifs et caractéristiques vérifiés le **06/10/2026**. Les prix peuvent évoluer après cette date.
 
-**Légende :**
-- ✅ Bonne / Très bonne : ressources suffisantes pour l'architecture prévue de DocuBlériot.
-- ⚠️ Limitée : suffisante pour commencer, mais moins de marge pour plusieurs utilisateurs ou services.
+**Légende :** 🇫🇷 ✅ = hébergement disponible en France.
 
 ---
 
@@ -75,97 +64,96 @@ Les critères utilisés pour la comparaison sont :
 | Trafic | Illimité | Illimité | Trafic sortant inclus |
 | Accès administrateur | Root | Root / Infogéré selon l'offre | Root |
 
-* Tarif OnetSolutions selon l'offre retenue.
-* Le tarif OnetSolutions de 12,79 € correspond au tarif annuel indiqué dans leur comparatif.
-
-\* Tarif promotionnel susceptible d'évoluer.
+\* Tarif OnetSolutions selon l'offre retenue.
 
 ---
 
 ## Comparaison pour DocuBlériot
 
-| Besoin du projet | [LWS](https://www.lws.fr/) | [Scaleway](https://www.scaleway.com/fr/) | [IONOS](https://www.ionos.fr/) | [OnetSolutions](https://onetsolutions.net/) |
-|---|---|---|---|---|
-| Application PHP | Oui | Oui | Oui | Oui |
-| Base de données MySQL/MariaDB | Oui | Oui | Oui | Oui |
-| API Android | Oui | Oui | Oui | Oui |
-| DocuSeal | Oui | Oui | Oui | Oui |
-| HTTPS | Oui | Oui | Oui | Oui |
-| Accès depuis Internet | Oui | Oui | Oui | Oui |
-| Hébergement en France | Oui | Oui | Selon l'offre | Oui |
-| Accès administrateur | Oui | Oui | Oui | Oui |
-| Adapté à DocuBlériot | Très bien | Très bien | Très bien | Très bien |
-
-**Vérification effectuée le 06/10/2026.**
+| Besoin du projet | [OnetSolutions](https://onetsolutions.net/) | [LWS](https://www.lws.fr/) | [Scaleway](https://www.scaleway.com/fr/) |
+|---|---|---|---|
+| Application PHP | Oui | Oui | Oui |
+| Base de données MySQL/MariaDB | Oui | Oui | Oui |
+| API Android | Oui | Oui | Oui |
+| DocuSeal | Oui | Oui | Oui |
+| HTTPS | Oui | Oui | Oui |
+| Accès depuis Internet | Oui | Oui | Oui |
+| Hébergement en France | Oui | Oui | Oui |
+| Accès administrateur | Oui | Oui | Oui |
+| Adapté à DocuBlériot | Très bien | Très bien | Très bien |
 
 ---
 
-# OVHcloud
+## Présentation des offres
 
-OVHcloud est une solution envisagée pour héberger DocuBlériot sur un serveur distant.
+### OnetSolutions — GP-8
 
-L'intérêt d'un VPS est de disposer d'un serveur avec un accès administrateur permettant d'installer les différents composants nécessaires au projet.
+L'offre **GP-8** dispose de :
 
-### Exemple d'offre étudiée
+- **4 vCPU Intel Xeon** ;
+- **8 Go de RAM DDR4** ;
+- **80 Go NVMe ou 160 Go SSD** ;
+- **250 Mbit/s** ;
+- trafic **illimité** ;
+- hébergement disponible en **France** ;
+- accès **Root**.
 
-**OVHcloud VPS-2**
-
-- 4 vCore
-- 8 Go de RAM
-- 75 Go de stockage NVMe
-- jusqu'à 1 Gbit/s
-- trafic illimité
-- serveur hébergé en France
-
-Cette configuration offre suffisamment de ressources pour faire fonctionner les différents services du projet.
+Cette configuration respecte les besoins minimums définis pour DocuBlériot et constitue l'offre la moins chère du comparatif.
 
 ---
 
-# LWS
+### LWS — VPS M et VPS L
 
-LWS a également été étudié comme solution d'hébergement.
+#### VPS M
 
-LWS propose plusieurs offres VPS avec différentes quantités de RAM, de stockage et de ressources processeur.
+- **4 vCores Intel Xeon** ;
+- **8 Go de RAM ECC** ;
+- **150 Go de stockage** ;
+- **200 Mbit/s** ;
+- trafic **illimité** ;
+- serveur disponible en **France** ;
+- accès **Root / Infogéré** selon l'offre.
 
-### Exemple d'offre étudiée
+#### VPS L
 
-**LWS VPS M**
+- **6 vCores Intel Xeon** ;
+- **12 Go de RAM ECC** ;
+- **200 Go de stockage** ;
+- **300 Mbit/s** ;
+- trafic **illimité** ;
+- serveur disponible en **France** ;
+- accès **Root / Infogéré** selon l'offre.
 
-- 4 vCore
-- 8 Go de RAM ECC
-- 150 Go de stockage NVMe
-- 250 Mbit/s
-- trafic illimité
-
-LWS possède également l'avantage de proposer des solutions avec différentes options d'administration du serveur.
-
----
-
-# Scaleway
-
-Scaleway est une entreprise française proposant notamment des serveurs et des instances hébergées dans différentes régions, dont Paris.
-
-Cette solution peut être intéressante pour un projet nécessitant un serveur en France.
-
-Les offres étudiées proposent notamment :
-
-- des processeurs virtuels
-- de la mémoire RAM
-- du stockage NVMe
-- une connexion réseau adaptée à une application web
+Le VPS L offre davantage de ressources que le VPS M et permet donc de disposer d'une marge supplémentaire pour l'évolution du projet.
 
 ---
 
-# IONOS
+### Scaleway — DEV1-L
 
-IONOS propose également des VPS pouvant être utilisés pour héberger une application web.
+L'offre **DEV1-L** dispose de :
 
-Les offres étudiées disposent notamment de :
+- **4 vCPU** ;
+- **8 Go de RAM** ;
+- stockage **SSD / stockage bloc** ;
+- **400 Mbit/s** ;
+- trafic sortant inclus ;
+- hébergement disponible en **France** ;
+- accès **Root**.
 
-- plusieurs vCore
-- différentes quantités de RAM
-- du stockage NVMe
-- une connexion réseau pouvant atteindre 1 Gbit/s
-- du trafic illimité selon l'offre
+Cette configuration répond également aux besoins minimums du projet et offre un débit réseau supérieur aux autres offres comparées.
 
-Les tarifs promotionnels doivent cependant être vérifiés avant de choisir définitivement cette solution.
+---
+
+## Conclusion
+
+Les trois solutions étudiées sont compatibles avec les besoins de **DocuBlériot**.
+
+| Hébergeur | Point fort principal | Avis |
+|---|---|---|
+| **OnetSolutions** | Prix et ressources | Très intéressant |
+| **LWS** | Choix entre plusieurs configurations | Très intéressant |
+| **Scaleway** | Débit réseau et infrastructure | Très intéressant |
+
+Pour un projet nécessitant au minimum **4 cœurs CPU et 8 Go de RAM**, les trois solutions peuvent être retenues.
+
+**OnetSolutions GP-8** présente le prix le plus faible parmi les offres répondant aux critères retenus, tandis que **LWS** offre plusieurs niveaux de puissance et que **Scaleway** propose un débit réseau plus important.
