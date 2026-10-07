@@ -50,16 +50,11 @@ Les critères utilisés pour la comparaison sont :
 
 | Choix | Fournisseur | Offre | CPU | RAM | Stockage | Débit réseau | Trafic | Prix indicatif HT/mois | Place pour DocuBlériot |
 |---|---|---|---:|---:|---:|---:|---|---:|---|
-|  | OVHcloud | VPS-1 | 2 vCores | 4 Go | 40 Go SSD NVMe | 500 Mbit/s | Illimité | 3,81 € | ⚠️ Limitée |
-|  | OVHcloud | VPS-2 non disponible | 4 vCores | 8 Go | 75 Go SSD NVMe | 1 Gbit/s | Illimité | 7,21 € | ✅ Bonne |
-|  | LWS | VPS S | 2 vCores | 4 Go ECC | 100 Go SSD NVMe | 250 Mbit/s | Illimité | 9,99 € | ⚠️ Limitée |
-|  | LWS | VPS M | 4 vCores | 8 Go ECC | 150 Go SSD NVMe | 200 Mbit/s | Illimité | 19,99 € | ✅ Bonne |
-|  | LWS | VPS L | 6 vCores | 12 Go ECC | 200 Go | 300 Mbit/s | Illimité | 29,99 € | ✅ Très bonne |
-|  | Scaleway | DEV1-M | 3 vCPU | 4 Go | SSD / stockage bloc | 300 Mbit/s | Selon consommation | ~14,74 € | ⚠️ Limitée |
-|  | Scaleway | DEV1-L | 4 vCPU | 8 Go | SSD / stockage bloc | 400 Mbit/s | Selon consommation | ~31,27 € | ✅ Bonne |
-|  | IONOS | VPS M+ | 2 vCores | 4 Go | 120 Go NVMe | Jusqu'à 1 Gbit/s | Illimité | 12 € | ⚠️ Limitée |
-|  | IONOS | VPS L+ | 4 vCores | 8 Go | 240 Go NVMe | Jusqu'à 1 Gbit/s | Illimité | 22 € | ✅ Très bonne |
-|:white_check_mark:| OnetSolutions | GP-8 | 4 vCPU Intel Xeon | 8 Go DDR4 | 80 Go NVMe | 250 Mbit/s | Illimité | 12,79 € | ✅ Très bonne |
+| | [OVHcloud](https://www.ovhcloud.com/fr/vps/vps-france/) | VPS-2 | 4 vCores | 8 Go | 75 Go SSD NVMe | 1 Gbit/s | Illimité | 7,21 € | ✅ Bonne |
+| | [OnetSolutions](https://onetsolutions.net/) | GP-8 | 4 vCPU Intel Xeon | 8 Go DDR4 | 80 Go NVMe | 250 Mbit/s | Illimité | 12,79 € | ✅ Très bonne |
+| | [LWS](https://www.lws.fr/) | VPS M | 4 vCores | 8 Go ECC | 150 Go SSD NVMe | 200 Mbit/s | Illimité | 19,99 € | ✅ Bonne |
+| | [LWS](https://www.lws.fr/) | VPS L | 6 vCores | 12 Go ECC | 200 Go | 300 Mbit/s | Illimité | 29,99 € | ✅ Très bonne |
+| | [Scaleway](https://www.scaleway.com/fr/) | DEV1-L | 4 vCPU | 8 Go | SSD / stockage bloc | 400 Mbit/s | Selon consommation | ~31,27 € | ✅ Bonne |
 
 **Tarifs et caractéristiques vérifiés le 06/10/2026. Les prix peuvent évoluer après cette date.**
 
