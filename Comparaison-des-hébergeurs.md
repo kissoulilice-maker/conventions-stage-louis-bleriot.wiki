@@ -66,7 +66,7 @@ Les critères utilisés pour la comparaison sont :
 
 ## Comparaison générale
 
-| Critère | OVHcloud | LWS | Scaleway | IONOS | OnetSolutions |
+| Critère | [OVHcloud](https://www.ovhcloud.com/fr/) | [LWS](https://www.lws.fr/) | [Scaleway](https://www.scaleway.com/fr/) | [IONOS](https://www.ionos.fr/) | [OnetSolutions](https://onetsolutions.net/) |
 |---|---|---|---|---|---|
 | Serveur en France | Oui | Oui | Oui | Selon l'offre | Oui |
 | Offre 4 Go RAM | 3,81 € HT | 9,99 € HT | ~14,74 € HT | 12 € HT | — |
@@ -81,8 +81,7 @@ Les critères utilisés pour la comparaison sont :
 ---
 
 ## Comparaison pour DocuBlériot
-
-| Besoin du projet | OVHcloud | LWS | Scaleway | IONOS |
+| Besoin du projet | [OVHcloud](https://www.ovhcloud.com/fr/) | [LWS](https://www.lws.fr/) | [Scaleway](https://www.scaleway.com/fr/) | [IONOS](https://www.ionos.fr/) |
 |---|---|---|---|---|
 | Application PHP | Oui | Oui | Oui | Oui |
 | Base de données MySQL/MariaDB | Oui | Oui | Oui | Oui |
@@ -93,7 +92,6 @@ Les critères utilisés pour la comparaison sont :
 | Hébergement en France | Oui | Oui | Oui | Selon l'offre |
 | Accès administrateur | Oui | Oui | Oui | Oui |
 | Adapté à DocuBlériot | Très bien | Très bien | Très bien | Très bien |
-
 **Vérification effectuée le 06/10/2026.**
 
 ---
