@@ -48,13 +48,12 @@ Les critères utilisés pour la comparaison sont :
 
 ## Comparatif des hébergeurs
 
-| Choix | Fournisseur | Offre | CPU | RAM | Stockage | Débit réseau | Trafic | Prix indicatif HT/mois | Place pour DocuBlériot |
+| Choix | Fournisseur | Offre | CPU | RAM | Stockage | Débit réseau | Trafic | Prix indicatif HT/mois | France |
 |---|---|---|---:|---:|---:|---:|---|---:|---|
-| | [OVHcloud](https://www.ovhcloud.com/fr/vps/vps-france/) | VPS-2 | 4 vCores | 8 Go | 75 Go SSD NVMe | 1 Gbit/s | Illimité | 7,21 € | ✅ Bonne |
-| | [OnetSolutions](https://onetsolutions.net/) | GP-8 | 4 vCPU Intel Xeon | 8 Go DDR4 | 80 Go NVMe | 250 Mbit/s | Illimité | 12,79 € | ✅ Très bonne |
-| | [LWS](https://www.lws.fr/) | VPS M | 4 vCores | 8 Go ECC | 150 Go SSD NVMe | 200 Mbit/s | Illimité | 19,99 € | ✅ Bonne |
-| | [LWS](https://www.lws.fr/) | VPS L | 6 vCores | 12 Go ECC | 200 Go | 300 Mbit/s | Illimité | 29,99 € | ✅ Très bonne |
-| | [Scaleway](https://www.scaleway.com/fr/) | DEV1-L | 4 vCPU | 8 Go | SSD / stockage bloc | 400 Mbit/s | Selon consommation | ~31,27 € | ✅ Bonne |
+|  | [OnetSolutions](https://onetsolutions.net/serveur-vps) | **GP-8** | 4 vCPU Intel Xeon | 8 Go DDR4 | 80 Go NVMe ou 160 Go SSD | 250 Mbit/s | Illimité | **12,79 €** | 🇫🇷 ✅ |
+|  | [LWS](https://www.lws.fr/serveur-dedie-infogere.php) | **VPS M** | 4 vCores Intel Xeon | 8 Go ECC | 150 Go | 200 Mbit/s | Illimité | **19,99 €** | 🇫🇷 ✅ |
+|  | [LWS](https://www.lws.fr/serveur-dedie-infogere.php) | **VPS L** | 6 vCores Intel Xeon | 12 Go ECC | 200 Go | 300 Mbit/s | Illimité | **29,99 €** | 🇫🇷 ✅ |
+|  | [Scaleway](https://www.scaleway.com/fr/tarifs/virtual-instances/) | **DEV1-L** | 4 vCPU | 8 Go | SSD / stockage bloc | 400 Mbit/s | Trafic sortant inclus | **~31,27 €** | 🇫🇷 ✅ |
 
 **Tarifs et caractéristiques vérifiés le 06/10/2026. Les prix peuvent évoluer après cette date.**
 
